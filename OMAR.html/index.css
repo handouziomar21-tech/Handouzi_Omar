@@ -1,0 +1,29 @@
+div{
+    justify-content: center;
+    display: flex;
+    
+}
+body{
+    left: 100vh;
+    right: 100vh;
+    background-color: brown;
+}
+td{
+    border: 1px solid white;
+}
+tr{
+    background: linear-gradient(to left,red,black);
+}
+table{
+    border-collapse: collapse;
+    padding: 0 5px;
+}
+a{
+    margin: 0 8px;
+    padding: 0 8px;
+    
+    color: white;
+}  
+a:hover{
+   cursor: pointer; 
+}
